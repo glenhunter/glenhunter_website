@@ -5,6 +5,7 @@ draft: false
 tags: ["Interior"]
 aliases:
   - "/2003/03/drywall-part-three-the-dust-st.html"
+image: "/galleries/20030308/0.jpg"
 ---
 
 Dad and I worked on drywall and insulation, Mom taped the vapour barrier seams. And Joanne, Joanne worked on the drywall seams, sanding and mudding in the bathroom. That just about sums up the day.

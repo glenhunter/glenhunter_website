@@ -5,6 +5,7 @@ draft: false
 tags: ["Interior"]
 aliases:
   - "/2005/07/stonework-and-serendipity.html"
+image: "/galleries/20050717/stonework1.jpg"
 ---
 
 Joanne and I were driving up to my parents on Saturday when she pointed out a tent, high up on a hill beside the highway. "I wonder what's going on up there?" she said. As we came by the base of the hill there was a sign: [Dry Stone Wall Association of Canada](http://www.dswac.ca). Well, I did what any self-respecting member of the Hunter family would do, I ditched Joanne and Gil at my parents and my father and I headed back to find out what was going on.

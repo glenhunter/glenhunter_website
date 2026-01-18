@@ -5,6 +5,7 @@ draft: false
 tags: ["Exterior"]
 aliases:
   - "/2002/11/the-cupola-ends.html"
+image: "/galleries/20021129/0.jpg"
 ---
 
 The east and west ends of the cupola roof overhang by 4 feet. Due to the vagaries of building construction no truss company could ever build them correctly so they won't supply them with the building trusses. Instead you have to custom build them yourselves on-site. In our case the truss campany screwed up and didn't supply beams long enough to support the overhang. So we called Paul and he suggested cantilevering the ends over the edge. Dad then designed a method of getting the compound angles by building a mini-truss and a custom cut 2x10 to take the tapers. These were attached to the last truss, and then we tied 16 foot 2x4's on 12" centres to the tops of our ends to act as the cantilever. See [yesterday's entry](http://www.glenhunter.ca/archives/000052.html) for more details ([and pictures](http://www.glenhunter.ca/gallery/20021129/index.html)).

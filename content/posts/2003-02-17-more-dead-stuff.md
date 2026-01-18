@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/02/more-dead-stuff.html"
+image: "/galleries/20030216/0.jpg"
 ---
 
 Nothing takes the edge off a really really crappy week like working with incredibly noxous chemicals. You betcha. We started sealing the concrete slab this weekend. This is the first chance that we've had to get it done, we had to wait for the heat to be working to apply the sealer. So now the fun starts. There's months of marks on the floor as well as all kinds of stucco that spilled on the floor from the straw bale. So we vaccuum, scrape the floor, sand and brush off any marks, vaccuum again, and run over the floor with slightly damp towels. Then we apply the sealer. Only two of us can work because we only have two good masks, so Dad and I take care of the sealer and Jo and my Mom take the dogs for a walk. We do the sealer last, right before we leave, the fumes really are that bad.

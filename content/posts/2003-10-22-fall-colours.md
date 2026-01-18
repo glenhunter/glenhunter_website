@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/10/fall-colours.html"
+image: "/galleries/20031021/0.jpg"
 ---
 
 Last week while Joanne was out and about she took some really nice pictures of the land and the fall colours.

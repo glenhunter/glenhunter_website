@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/04/a-long-soft-road.html"
+image: "/galleries/20030412/0.jpg"
 ---
 
 Just when the driveway dries out we get 12" more snow. Then that snow melts, and the driveway's back to a muddy rutted mess. Mom and Dad can't get in anymore with their Subaru because the ruts are so deep that the car bottoms out. We don't have any problem but then I haven't taken the snow tires off the truck yet.

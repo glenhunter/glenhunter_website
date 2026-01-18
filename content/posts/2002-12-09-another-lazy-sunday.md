@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/12/another-lazy-sunday.html"
+image: "/galleries/20021208/0.jpg"
 ---
 
 We're still busy trying to get everything ready for the windows and roof. Both of which are supposed to be installed on the 16th of December. Rene and I got the last two pieces of plywood down on the roof this morning and then he got to work on the insulation blocking and fascia board.

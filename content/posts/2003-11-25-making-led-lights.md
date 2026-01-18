@@ -5,6 +5,7 @@ draft: false
 tags: ["Lights"]
 aliases:
   - "/2003/11/making-led-lights.html"
+image: "/galleries/20031124/0.jpg"
 ---
 
 We had always intended to install lights in the gallery, and had run wire for four lights, at either end and in between the fans. But while I found many lights I liked I never found any that met that sweet spot of looks, power consumption (low) and price. So I decided to try and make my own.

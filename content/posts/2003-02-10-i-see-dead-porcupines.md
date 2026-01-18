@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/02/i-see-dead-porcupines.html"
+image: "/galleries/20030209/0.jpg"
 ---
 
 House wise, today was much like yesterday. Mom kept sealing up the vapour barrier and Dad and I did a bunch of odd jobs around the house. We labelled all of the circuit breakers and tested that they all had power. We sealed some of the front windows and worked at removing the ends of the window shims that are still exposed. I vacuumed up the gallery area, and finally got around to cutting off the extra window gasket. Periodically we'd go to the utility room and stare in a perplexed manner at the inverter or boiler. Something's going on between those two, and I don't like it.

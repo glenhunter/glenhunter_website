@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/01/the-restorative-powers-of-soup.html"
+image: "/galleries/20030126/0.jpg"
 ---
 
 The insulation is pretty much done so the house is no longer hemorrhaging hot air. Dad guessed within 6 bags how much insulation we needed, a pretty impressive feat. He's buying the rest on Monday. He'll also be trying to coordinate the propane guys and Dan Peel to get the gas hooked up to the boiler so that we can start heating the place. (You've all been chanting right? 'Cause it does seem to be working....)

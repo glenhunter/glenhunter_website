@@ -5,6 +5,7 @@ draft: false
 tags: ["Woodworking"]
 aliases:
   - "/2008/04/bench-update.html"
+image: "/galleries/20080420/endvise.jpg"
 ---
 
 There hasn't been a huge amount of progress on the bench this week. Both side have been planed (relatively) flat. The top will get a final touch up once the bottom has been completed and attached. Unfortunately some of the boards have pretty nasty grain and I've had problems with tear-out. I may splurge and buy a smaller low-angle plane to do the final surfacing.

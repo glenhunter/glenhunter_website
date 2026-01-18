@@ -5,6 +5,7 @@ draft: false
 tags: ["Exterior"]
 aliases:
   - "/2003/07/the-barn-comes-down.html"
+image: "/galleries/20030711/0.jpg"
 ---
 
 We pulled the last part of the barn down today. It took quite a bit of doing. Despite its lean it was quite sturdy. We finally got the last section down by pulling with the bulldozer.

@@ -5,6 +5,7 @@ draft: false
 tags: ["Interior"]
 aliases:
   - "/2003/02/noxious-fumes-redux.html"
+image: "/galleries/20030221/0.jpg"
 ---
 
 We had a great day today. I caulked the outside windows. Dad and I put the second pane of glass in the front door. Dad is building a little hut for the generator so that it can sit outside and be locked up safely. We've been charging the batteries with the generator over a fairly thick 100' extension cord. By putting the generator outside of the battery room we can use a shorter length of #10 wire. So what? Well there was a 10 volt drop across the 100' cord and we could only charge at 15 amps. With the #10 cable we get no voltage drop and can charge at 25 amps. That makes a big difference when you are charging the batteries.

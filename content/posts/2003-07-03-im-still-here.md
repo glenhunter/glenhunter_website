@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/07/im-still-here.html"
+image: "/galleries/20030703/0.jpg"
 ---
 
 Sorry about the break there. Things got busy work wise and I loaned my camera out so I didn't even have any new pictures from around the house.

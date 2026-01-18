@@ -5,6 +5,7 @@ draft: false
 tags: ["Gil", "Interior"]
 aliases:
   - "/2009/01/the-ceiling-part-1.html"
+image: "/galleries/20090112/fitting.jpg"
 ---
 
 Over the Christmas holiday's we started covering the ceiling in the gallery space with tongue and groove cedar. Dad won the cedar at an auction last spring for a very good price. We won a large stack of boards almost all of which were 16' long, 8" wide and all were tongue and grooved. Unfortunately about 40% of the boards were in pretty bad shape: worm-eaten, weathered, rotten, or warped in some way. We've been cladding our various sheds in the crappier boards and putting aside the good ones to use inside. This fall Joanne and Mom sanded and finished some of those good boards and that's what we've been using.

@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/happy-birthday-jo.html"
+image: "/galleries/20030502/0.jpg"
 ---
 
 Yep, today's her birthday. I'm not telling how old.

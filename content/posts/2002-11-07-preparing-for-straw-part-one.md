@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/preparing-for-straw-part-one.html"
+image: "/galleries/20021106/0.jpg"
 ---
 
 We have two days to get ready for the straw bale raising on Friday. We have to finish the purlins, plywood and corners so that we can get the Ice and Water shield down. We have to put plywood under the trusses around the outside edge. The straw bales sit on the curb, and they rest against the plywood at the top.

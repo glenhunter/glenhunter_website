@@ -5,6 +5,7 @@ draft: false
 tags: ["Woodworking"]
 aliases:
   - "/2008/04/making-the-bench-top.html"
+image: "/galleries/20080413/dadjointing.jpg"
 ---
 
 Holy crap I'm tired.

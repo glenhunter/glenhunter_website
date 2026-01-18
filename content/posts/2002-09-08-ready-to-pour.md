@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/09/ready-to-pour.html"
+image: "/galleries/20020908/0.jpg"
 ---
 
 Scratch another alternative career from the list. Foundation work, especially in 30 degree heat is NOT fun. I don't need to do that again. We worked all day Friday, and Saturday. Joanne, my dad, and I went back today to finish up, we worked until 10am just finishing up a few things that were missed and tieing the rebar in the wooden forms. But the forms are done and we're ready for the concrete to get poured either Monday or Tuesday.

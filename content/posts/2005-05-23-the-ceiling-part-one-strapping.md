@@ -5,6 +5,7 @@ draft: false
 tags: ["Interior"]
 aliases:
   - "/2005/05/the-ceiling-part-one-strapping.html"
+image: "/galleries/20050523/strapping1.jpg"
 ---
 
 Well I guess that was easier than expected. Though I don't know how we would have done it without a nail gun (*Thanks S!*). Thursday I had 200 1"x2" delivered and Friday we braved pre-May 24 traffic to buy supplies.

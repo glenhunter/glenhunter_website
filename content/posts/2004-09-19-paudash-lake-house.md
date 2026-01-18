@@ -5,6 +5,7 @@ draft: false
 tags: ["Sustainable Homes"]
 aliases:
   - "/2004/09/paudash-lake-house.html"
+image: "/galleries/20040919/0.jpg"
 ---
 
 I returned last night from four days working with the gang from Camel's Back on a house on Paudash Lake, just south of Bancroft. In addition to Pete and Tina, Stephen, Lesley, Ryan and new guy Paul were also out. It's a neat house, most of the wood was cut from the property, and it's built with hemp bales. It's first time that I've worked on a house built with hemp bales. They're a pain in the ass. The hemp doesn't rip, it's bleeding hard to pierce them and they dull any blade. I think I'll stick with regular straw for my next project.

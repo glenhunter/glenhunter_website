@@ -5,6 +5,7 @@ draft: false
 tags: ["Exterior"]
 aliases:
   - "/2002/12/roofing-part-two.html"
+image: "/galleries/20021223/0.jpg"
 ---
 
 The roof is done. Soffits and fascia will go on some time in January. Many thanks to Mike of MG Construction and his crew of Rich and Rob. It snowed today, just flurries but it was cold and windy up on the roof, they were ever cheerful and took the time to make sure that everything was done right - not to mention that they worked through the weekend and bumped a couple of jobs to get our steel up.

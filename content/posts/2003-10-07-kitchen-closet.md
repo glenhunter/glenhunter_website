@@ -5,6 +5,7 @@ draft: false
 tags: ["Interior"]
 aliases:
   - "/2003/10/kitchen-closet.html"
+image: "/galleries/20031007/0.jpg"
 ---
 
 With Joanne due in less than three weeks the house has once again been the focus of frantic activity. The kitchen is done except for an upper shelf and kickplates.

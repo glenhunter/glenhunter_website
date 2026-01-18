@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/04/who-was-that-masked-man.html"
+image: "/galleries/20030421/0.jpg"
 ---
 
 Joanne here - a new voice. We had a few more visitors this weekend. On Saturday the president of Thermotech Windows stopped by to take a look and get some pictures. We had broken a lever on one of our front casements and he brought a replacement. He said he'd keep our spare window in mind and suggested we post it here. Window anyone?

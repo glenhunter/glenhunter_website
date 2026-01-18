@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/04/pictures-from-sunday.html"
+image: "/galleries/20030413/0.jpg"
 ---
 
 Well I had hoped to do an entry about Sunday sooner than this, oh well.

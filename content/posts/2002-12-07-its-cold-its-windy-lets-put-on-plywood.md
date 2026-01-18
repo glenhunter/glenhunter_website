@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/12/its-cold-its-windy-lets-put-on.html"
+image: "/galleries/20021207/0.jpg"
 ---
 
 Rene and I just about finshed sheeting the cupola roof. We just have two boards at the end to finish up, the it's on to the fascia boards. And no, I don't really know how we're going to do the front ones without leaning out over that six foot overhang. At least Rene's got a safety line.

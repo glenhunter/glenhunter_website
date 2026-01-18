@@ -5,6 +5,7 @@ draft: false
 tags: ["Interior"]
 aliases:
   - "/2003/03/drywall-part-two-fun-in-the-sn.html"
+image: "/galleries/20030302/0.jpg"
 ---
 
 Taped and mudded today. Joanne came up from the city in the morning. The first coat is done. The second tomorrow, if we have time.

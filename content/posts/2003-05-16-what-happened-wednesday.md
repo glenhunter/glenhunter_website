@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/what-happened-wednesday.html"
+image: "/galleries/20030514/0.jpg"
 ---
 
 I knew things were going too smoothly with Bell. But we'll get to that.

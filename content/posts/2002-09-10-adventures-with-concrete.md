@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/09/adventures-with-concrete.html"
+image: "/galleries/20020910/0.jpg"
 ---
 
 [So we filled the forms today.](http://www.glenhunter.ca/gallery/20020910/index.html) Four truckloads of concrete - about 30 cubic metres, and we had a pumper truck to fill the forms with. After the concrete comes out of the pumper - and boy does it come out fast - I went around and tamped it down to make sure that the concrete got all the way to the bottom of the forms. Almost all of the wooden forms in centre of the house burst from the pressure and emergency repairs had to be effected. Then the forms had to be refilled by hand - being the youngest I got to do that - I don't feel very young anymore.

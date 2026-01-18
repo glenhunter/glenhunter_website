@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/straw-bale-day-part-two-sunday.html"
+image: "/galleries/20021110/0.jpg"
 ---
 
 Well, we got to do a bunch more on the straw bale today. Mostly we worked inside stuffing holes with straw and stitching the inside mesh to the outside mesh. The rain broke briefly after lunch and we grabbed a bunch of bales and finished off the back wall.

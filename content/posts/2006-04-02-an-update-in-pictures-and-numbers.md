@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2006/04/an-update-in-pictures-and-numb.html"
+image: "/galleries/20060402/ceara.jpg"
 ---
 
 Ceara's 13. She just got groomed. The groomer went a bit nuts with the sheers. Ceara is ***not*** impressed.

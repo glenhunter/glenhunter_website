@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/09/a-fine-start-to-the-morning.html"
+image: "/galleries/20020927/0.jpg"
 ---
 
 So I got up early this morning and headed up to the land to meet the guy who's going to pour our slab. I had to make sure that our bracing was adequate (it was) and I had to choose a tint for the floor (Jo and I aren't fans of grey, I chose a tan colour).

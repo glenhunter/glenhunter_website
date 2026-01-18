@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2005/04/whats-happening-this-summer-ou.html"
+image: "/galleries/20050420/0.jpg"
 ---
 
 Did I mention that it's going to be a busy summer?

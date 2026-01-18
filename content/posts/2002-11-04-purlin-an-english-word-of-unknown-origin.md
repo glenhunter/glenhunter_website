@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/purlin-an-english-word-of-unkn.html"
+image: "/galleries/20021103/0.jpg"
 ---
 
 Today was quite the day. It started out with the entire countryside covered in about 2 centimetres of the most pristine white fluffy snow. The temperature was just below zero and the sky was clear and blue. Beautiful.

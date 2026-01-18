@@ -5,6 +5,7 @@ draft: false
 tags: ["Interior"]
 aliases:
   - "/2005/10/interior-work-part-one.html"
+image: "/galleries/20051023/0.jpg"
 ---
 
 Sometimes life interupts the blog and this has been one of those times. But there has been some great progress in the last few weeks, despite more than a few setbacks. I've picked up a contract in the city and so with Joanne home on leave now I'm cimmuting into Toronto on a daily basis. Needless to say this has cut into my available time for working on the house. Recognizing this we hired a friend of my father's, Russ, to help us with the framing if the interior walls. Gil has walls and a room, but no doors. We have an entry to our bedroom room and a linen closet but no door either. Our weekend alarm clock is Gil jumping onto our bed.

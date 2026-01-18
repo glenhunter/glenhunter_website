@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/04/a-fine-winter-day.html"
+image: "/galleries/20030406/0.jpg"
 ---
 
 However odd it might be having a day like today in April, it was a beautiful one. Just above 0C, blue sky, bright sun, and everything coated in ice. Everything was glittering like fields of tinsel.

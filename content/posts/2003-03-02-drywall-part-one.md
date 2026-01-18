@@ -5,6 +5,7 @@ draft: false
 tags: ["Interior"]
 aliases:
   - "/2003/03/drywall-part-one.html"
+image: "/galleries/20021111/0.jpg"
 ---
 
 Saturday. Beautiful day. Sunny, warm (-2C). The panels were pumping out 10 amps (which is about the max). We ran the generator all day to refresh the batteries. The timer seems to be working, Dad ran the generator on Monday, and it wasn't run again until today. The batteries seemed to be just fine.

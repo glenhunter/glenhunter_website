@@ -5,6 +5,7 @@ draft: false
 tags: ["Exterior"]
 aliases:
   - "/2002/12/weve-got-windows.html"
+image: "/galleries/20021213/0.jpg"
 ---
 
 The windows came today and there were only two errors. We ordered an extra window for the back corner that was somehow left off of the original order but the window that came was way too small. So it went back and the window people are sending out a replacement ASAP. The second problem is one of those annoying things that seems to happen all to often when you are building a house, I relate it here as a tale of warning.

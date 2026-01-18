@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/bales-rain-other-fun-stuff.html"
+image: "/galleries/20021122/0.jpg"
 ---
 
 Dave. Yes another Dave. Dave from Jerry's crew showed up on Wednesday with another Dave, and they're going to finish the back wall of the cupola. They got the first post up today, but got rained out. They're coming back this weekend and we have a crane booked and they're going to get that stuff done. Mike Cooper's coming this weekend as well, he and Dad are going to get the ends of the cupola trusses built. I always feel better when Mike comes out, I just know when he's around that he's going to make sure things are done right.

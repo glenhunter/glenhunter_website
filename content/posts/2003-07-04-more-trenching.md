@@ -5,6 +5,7 @@ draft: false
 tags: ["Exterior"]
 aliases:
   - "/2003/07/more-trenching.html"
+image: "/galleries/20030704/0.jpg"
 ---
 
 We got the trench filled in today. Tomorrow we start on the septic bed.

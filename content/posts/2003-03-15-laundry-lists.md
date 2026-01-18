@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/03/laundry-lists.html"
+image: "/galleries/20030314/0.jpg"
 ---
 
 I've been feeling like the entries have been more like lists lately, and I'm not happy about it. The thing is we're getting down to the end, or at least if you squint, and the light's right, you can see the end, somewhere, out there... The tasks are changing, it's no longer about the big strokes, and the house doesn't change massively from week to week anymore. It's harder to take pictures for the same reason. I think the tenor of the blog may start changing, does anybody have any suggestions? Any questions about the house?

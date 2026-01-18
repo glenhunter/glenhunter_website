@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/03/starting-to-feel-like-home.html"
+image: "/galleries/20030303/0.jpg"
 ---
 
 Simon from [Generation Solar](http://www.generationsolar.com) came by Monday morning to give us an overview of the system and all the various intricacies of the inverter and charger. Being the way we are Dad and I had been messing around with all of the various settings and variables but it was nice to have a pro go over the whole thing with us. One of the most frustrating aspects of the whole solar/wind inverter/charger setup is that there are no good monitoring tools available. Neither the inverter nor the charger save any kind of logs and only the inverter has a serial out for computer logging. The controller for the wind generator doesn't even have an analog meter to let you know who much power the wind generator is producing RIGHT NOW. Dad and I are bit heads - we want sophisticated logging tools! Simon knows of two tools for monitoring one is a $500 box and the other is a $1200 box. Yeah right. Or we could use the Trace stuff and leave a computer ON next to the inverter, wasting power just to track our usage. Ah... no.

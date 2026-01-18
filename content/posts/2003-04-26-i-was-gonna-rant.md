@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/04/i-was-gonna-rant.html"
+image: "/galleries/20030424/0.jpg"
 ---
 
 ... but now I'm not. I had a big ol' rant prepared on the age old topic of contractors who don't show up. Except it turns out he showed up, at night, after we had left. Now I could deliver a mini rant on the subject of contractors who don't call, but really I'm just happy to find out that the work is done.

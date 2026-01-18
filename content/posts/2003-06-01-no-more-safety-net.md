@@ -5,6 +5,7 @@ draft: false
 tags: ["Renewable Energy"]
 aliases:
   - "/2003/06/no-more-safety-net.html"
+image: "/galleries/20030601/0.jpg"
 ---
 
 We've got our phone and water (thanks Simon!!) back. The phone line was fixed with a quick underground splice, and Simon fixed the pump by turning it off, and then on again. Which, I would like it noted, Dad and I both did several times over the previous 24 hours, but apparently not with the years of experience, and skill that Simon alone posesses. Now we're coming to terms with having to keep a very close eye on our energy consumption since we don't have a generator to fall back on anymore.

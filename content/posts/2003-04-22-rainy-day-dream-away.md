@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/04/rainy-day-dream-away.html"
+image: "/galleries/20030422/0.jpg"
 ---
 
 We have a mailbox now. Amazingly the post office has been the least bureaucratic group we've had to deal with (so far). Their criteria for starting mail service is: install a mailbox, put your name on it, call them. Oh, and the mailbox may not be more than 42" off the ground. So tomorrow I will put my name on it, and call them.

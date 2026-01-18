@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/01/no-heat-plenty-of-cold.html"
+image: "/galleries/20030122/0.jpg"
 ---
 
 I'm pleased to report that the passive solar design and the windows seem to be working. It was bitterly cold out today: -18C in the sun, -30C with the wind chill. You couldn't take your gloves off outside for more than a few seconds. But inside the house the temperature climbed up to -3C, and that was without a good deal of the ceiling insulation. If we cold hold that heat in we'd be doing great. [I took a picture of the thermometer after lunch](http://www.glenhunter.ca/gallery/20030122/index.html). The windows certainly generate heat, they're very warm when you stand near them, but until we get the house sealed up we won't know how well they hold it in.

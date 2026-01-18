@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/09/foam-and-wire.html"
+image: "/galleries/20020922/0.jpg"
 ---
 
 Sunday we were back at the land. This time we were laying the foam underlayment for the slab, and the wire that goes above it. The radiant in-floor heating coils will be tied to the wire mesh which will be in the centre of the slab. How do they get the wire mesh into the centre of the slab? They have poles with hooks and while they're pouring they hook the wire and pull it up.

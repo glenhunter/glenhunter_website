@@ -5,6 +5,7 @@ draft: false
 tags: ["Lights"]
 aliases:
   - "/2004/01/the-dining-room-light.html"
+image: "/galleries/20040104/0.jpg"
 ---
 
 I've finished the prototype of the dining room light ([pictures here](http://www.glenhunter.ca/gallery/20040104/20040104.html)). It's been hanging for a week now and I'm fairly pleased with the results, though there are some adjustments to be made. Like the [gallery lights](http://www.glenhunter.ca/archives/000302.html) this fixture uses LED's. There are four bulbs, each 1 watt, wired with two small power supplies on the ceiling. The drawback to using two power supplies is that I need to run four conductor wire down to the light (which is bulky). The benefit is that all four lights are quite bright.

@@ -5,6 +5,7 @@ draft: false
 tags: ["Declan", "Exterior", "Gil"]
 aliases:
   - "/2008/03/tobogganing.html"
+image: "/galleries/20080329/declan.jpg"
 ---
 
 The tobogganing conditions the last couple of weeks have been stellar. We have 2' of hard pack snow than runs smooth down the back hills and almost right to the house. Conditions are best in the morning after a good cold night when the crust is still frozen. By mid-afternoon this crust is slushy and the hills are slower.

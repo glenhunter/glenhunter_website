@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/12-weeks-maybe-not.html"
+image: "/galleries/20030501/0.jpg"
 ---
 
 Good day for scheduling today. Most of the appliances got delivered, and, BIG NEWS, the shower base is going to be delivered tomorrow. It was supposed to be 12 weeks but turned out to be more like 6. Once we have the base in place we can order the glass and fibreglass the back wall. We may not have to bathe in the bathtub after all.

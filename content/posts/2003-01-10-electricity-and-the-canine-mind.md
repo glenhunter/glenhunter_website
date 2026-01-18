@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/01/electricity-and-the-canine-min.html"
+image: "/galleries/20030109/0.jpg"
 ---
 
 The electrical inspector came by today to do a 'rough-in inspection'. He was quite happy with everything he saw, offered us some excellent advice and told us a few things we could do that will certainly make our lives easier. A very easy guy to get along with. Dad and I spent the rest of the day working on our wiring. We're just about done. I bought another 75m spool of 14/3, so far we've used around 300m of 14/2 and if we use up this new spool we'll have used 225m of 14/3. We have quite a few three-way switches. We'll have the wiring completely done this weekend. Simon and JP are coming by tomorrow to do some work on the solar stuff and hopefully Brian will be coming back soon to help us with the panel. We could have electricity in a matter of weeks!

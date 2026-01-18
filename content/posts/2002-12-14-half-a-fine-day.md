@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/12/half-a-fine-day.html"
+image: "/galleries/20021214/0.jpg"
 ---
 
 We had Mike and Dave for only half the day today so we started at 8am. It was warmer than it has been for a while and we set them to work on trimming the back beam and setting up the boxes for the back windows. Meanwhile Rene finished up the fascia board and put up blocks for the ceiling drywall. I helped Dad, helped Mike and Dave, and shovelled the last of the snow off of the roof.

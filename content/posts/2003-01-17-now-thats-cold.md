@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/01/now-thats-cold.html"
+image: "/galleries/20030117/0.jpg"
 ---
 
 Today when I left the house, I walked out the front door and locked it behind me. That felt so cool.

@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/09/preparing-for-the-slab.html"
+image: "/galleries/20020921/0.jpg"
 ---
 
 We put in the forms for the slab today. We're hoping it can get poured late next week. We still have to put insulation under it, plus rough in the plumbing and lay the pipes for the radiant in-floor heating system.

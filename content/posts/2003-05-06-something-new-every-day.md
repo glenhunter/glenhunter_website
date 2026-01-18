@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/something-new-every-day.html"
+image: "/galleries/20030505/0.jpg"
 ---
 
 It's a cliche but everyday I'm at the house I learn something. Today Pete was teaching me some better stuccoing skills. We were filling in cracks on the walls, as well as the gaps where the straw/stucco settled over the winter. Once the cracks and gaps are filled we can start applying the white marble stucco mixture. I'm hoping to help with that tomorrow, and learn some super smooth stucco skills.

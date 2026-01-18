@@ -5,6 +5,7 @@ draft: false
 tags: ["Renewable Energy"]
 aliases:
   - "/2003/06/the-tower-part-two-turbine.html"
+image: "/galleries/20030611/0.jpg"
 ---
 
 It's up. J.P. flipped the switch at 5:00pm last evening and we started generating power. There wasn't really much wind, so we weren't generating very much power, but it was very gratifying none-the-less. We got a bit more wind later that night and I stood outside for a while, and when it's really spinning you can just barely hear the turbine down at the house. Unfortunately there is no meter of any sort on the wind generator controller box in the house so I have ordered a separate meter to track the wind power.

@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/a-day-of-adventures.html"
+image: "/galleries/20030503/0.jpg"
 ---
 
 ...and more tours. Glen and Ron did a huge clean up job in the morning and Donna and I joined to help. The place looked fantastic, and our plan to move in a few weeks didn't seem so crazy. Just as Glen and Ron were unwrapping the fridge and getting it ready to plug in, my Mom and Dad arrived (Anna and Nick) for the birthday/Mother's day celebration. Then it was more tours as Ron and Donna's neighbours Jim and Michelle stopped by with their kids and some friends.

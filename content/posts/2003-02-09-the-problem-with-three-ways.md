@@ -5,6 +5,7 @@ draft: false
 tags: ["Electrical"]
 aliases:
   - "/2003/02/the-problem-with-threeways.html"
+image: "/galleries/20030208/0.jpg"
 ---
 
 So the fun with wiring continues. Dad and I keep disagreeing on how to wire up three-way switches. Dad thought there was a problem with a switch and re-wired it but while it worked, it wasn't right. This morning we set out together and we re-wired every single light and three way switch in the house. We now have working lights in the back rooms, and the mud-room, plus proper switched power to the front and back door exterior lights. Paul (the architect) lent us a book about the electrical code and we just wired everything up with the book open in front of us, saved arguing, and everything works. We'll hook up the other lights as we acquire them.

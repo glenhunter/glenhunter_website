@@ -5,6 +5,7 @@ draft: false
 tags: ["Renewable Energy"]
 aliases:
   - "/2003/06/the-tower-part-one-erection.html"
+image: "/galleries/20030606/0.jpg"
 ---
 
 We could not have asked for a better day to raise the tower. 22 degrees, nice breeze, warm sun and clear blue skies. The breeze helped keep the black flies and deer flies away, mostly.

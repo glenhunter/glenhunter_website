@@ -5,6 +5,7 @@ draft: false
 tags: ["Declan", "Electrical", "Renewable Energy"]
 aliases:
   - "/2008/12/new-panels.html"
+image: "/galleries/20081208/declan.jpg"
 ---
 
 Last month we installed two more 175W solar panels to our array. For those keeping track we now have eight 85W BP solar panels, four 165W Sharp panels, and two 175W Sharp panels for a grand total of 1360W.

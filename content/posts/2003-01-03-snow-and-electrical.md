@@ -5,6 +5,7 @@ draft: false
 tags: ["Electrical"]
 aliases:
   - "/2003/01/snow-and-electrical.html"
+image: "/galleries/20030102/0.jpg"
 ---
 
 We spent the afternoon working on the wiring again. We've got the wires layed out where we want them and now we're just stapling them in place. Mom and Jo are busy sanding the posts and beams. One pass with 60 grit, and later they'll do another pass with 120 grit. Yesterday in Peterborough we bought Joanne her own Random Orbital Sander, so now she has steel-toed boots, a tool belt, a hammer, and a power tool. She's rough and ready to go!

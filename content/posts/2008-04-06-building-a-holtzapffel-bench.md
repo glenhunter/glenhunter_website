@@ -5,6 +5,7 @@ draft: false
 tags: ["Woodworking"]
 aliases:
   - "/2008/04/building-a-holtzapffel-bench.html"
+image: "/galleries/20080406/dadjointing.jpg"
 ---
 
 I determined some time ago, not long after [building the coffee table](http://www.glenhunter.ca/2005/01/the-coffee-table.html) in fact, that my ability to draw interesting furniture designs exceeded my woodworking skills. I also felt that it would be something of a tragedy to spend [all of this time cutting and milling lumber](http://www.glenhunter.ca/2005/05/logging-1.html) only to wreck the boards due to my incompetence.

@@ -5,6 +5,7 @@ draft: false
 tags: ["Interior"]
 aliases:
   - "/2004/07/interior-pictures-of-the-house.html"
+image: "/galleries/20040728/0.jpg"
 ---
 
 These [interior pictures of the house](http://www.glenhunter.ca/gallery/20040728/20040728.html) are pretty much the same as the ones that appeared on [MocoLoco](http://www.mocoloco.com), but larger and with additional captions.

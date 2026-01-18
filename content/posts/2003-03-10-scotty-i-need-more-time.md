@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/03/scotty-i-need-more-time.html"
+image: "/galleries/20030309/0.jpg"
 ---
 
 There just isn't enough time in a weekend. It's a cliche I know but it has never seemed more true than now. I have got to start taking a day or two a week and heading up to the land to get stuff done. I just can't get enough done in two days.

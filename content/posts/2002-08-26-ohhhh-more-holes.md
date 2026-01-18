@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/08/ohhhh-more-holes.html"
+image: "/galleries/20020826/0.jpg"
 ---
 
 Alas, no concrete today, but the [forms are in](http://www.glenhunter.ca/gallery/20020826/) and the inspector will be inspecting tonight. I have been assured that the concrete will flow tomorrow. My father said he'll go down to take pictures (holes with concrete!!)

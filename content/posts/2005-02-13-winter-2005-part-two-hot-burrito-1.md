@@ -5,6 +5,7 @@ draft: false
 tags: ["Passive Solar"]
 aliases:
   - "/2005/02/winter-2005-part-two-hot-burri.html"
+image: "/galleries/20050130/0.jpg"
 ---
 
 When it is sunny (in the winter) the house gets very warm. It has been sunny all day today and the inside temperature is 27C. It'll probably get up to 28C before the sun goes down. Now as uncomfortable as 28C is (to us) one big benefit is that most nights we can carry that heat through to the enxt morning. In other words the floor system (which consumes a lot of electricity) does not have to come on. That said, a shading strategy is under development and will hopefully be put in place by next winter.

@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/lazy-sunday.html"
+image: "/galleries/20030504/0.jpg"
 ---
 
 Not a whole bunch to report today. Jo and my mom went to a baby shower for my cousin, Dad and I stayed at the house. Ian came down and with his help we managed to get the last of the drywall up in the back room. We had lunch and Ian and I went out for a nice long walk. It was a beautiful day, sunny, clear, and perfect temperature.

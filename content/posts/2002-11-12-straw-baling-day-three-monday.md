@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/straw-baling-day-three-monday.html"
+image: "/galleries/20021111/0.jpg"
 ---
 
 Same stuff as yesterday basically. We finished off the west wall, and we got most of the stuff laid out for the inside walls. Tomorrow we should be able to get the ice and water shield finished.

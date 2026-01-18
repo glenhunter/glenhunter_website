@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/the-last-day-for-me.html"
+image: "/galleries/20021112/0.jpg"
 ---
 
 Today was my last day at the land, I'm posting this from the city. It's been a wild 6 days, every joint in my body aches. That's a lot of manual labour for a guy who's used to sitting in front of a computer all day.

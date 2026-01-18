@@ -5,6 +5,7 @@ draft: false
 tags: ["Heating"]
 aliases:
   - "/2003/01/the-obligatory-thermostat-pict.html"
+image: "/galleries/20030130/0.jpg"
 ---
 
 Got up to 14C in the house today. Hoo-ray!! I love winter, but this -20C stuff gets pretty damn tiring.

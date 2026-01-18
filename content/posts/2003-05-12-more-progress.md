@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/more-progress.html"
+image: "/galleries/20030511/0.jpg"
 ---
 
 It rained most of the day. Which in our case is good and bad. Good because it made the house more humid which helps the stucco. We were getting some pretty bad cracking and crinkling on the freshly stucco'd walls, part of the reason for this could be that the walls are so dry that they are pulling the moisture out of the stucco mixture too quickly. Bad because we depend on the sun for our power.

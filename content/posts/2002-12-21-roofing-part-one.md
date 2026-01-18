@@ -5,6 +5,7 @@ draft: false
 tags: ["Exterior"]
 aliases:
   - "/2002/12/roofing-part-one.html"
+image: "/galleries/20021221/0.jpg"
 ---
 
 The cupola is covered. Yippee!! No more annoying drips down the back of your neck as you work in the front. Tomorrow they start on the back portion, but it'll take much longer to do that - they're expecting to spend the next two days on it. Mike and Rich came out from MG Construction, really nice guys, good humoured and very easy to work with. Interestingly enough they have put quite a few roofs on straw bale homes, they are VERY impressed with our walls, they say that the other houses that they have worked on have had very uneven walls, real rough work. So cudo's to Camel's Back! Much as I'd like to take the credit it belongs to the care taken by Pete, Tina, Stephen and Andrew (who incidently didn't work on those other houses).

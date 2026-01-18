@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/today-we-baled-part-one-saturd.html"
+image: "/galleries/20021109/0.jpg"
 ---
 
 What a great day. A chaotic whirlwind of a great day. From 8am to 9:30 we did prep work, by which time the majority of our volunteers had arrived. Also in attendence were the building inspector (Andy Van Hoof) and Paul Dowsett (the architect). Then we gathered round for a quick demo on how to tie half and part bales. We moved to the other side and had a small ceremony when we placed the first bale. We wanted my parents to be there helping do that because without them this house would not be where it is now, and there is as much of their sweat and effort in this house as ours.

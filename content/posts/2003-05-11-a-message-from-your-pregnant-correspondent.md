@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/a-message-from-your-pregnant-c.html"
+image: "/galleries/20030510/0.jpg"
 ---
 
 Joanne here again. It was another busy day as we try to get things done before the big move (now confirmed to our landlord as May 25). Pete and Tina worked on the final coat of stucco. Glen has become quite the skilled drywaller (but if anyone asks for his help on this he will deny all knowledge of drywalling or his repetitive stress injuries will suddenly flare up) and after working on the back bathroom/storage room he learned some more about stuccoing from Pete and Tina. Donna and I finished priming the utility room. She helped Ron with the tub base and I put some Tremclad on the metal around the newly installed shower base (don't worry Karen, I wore my respirator).

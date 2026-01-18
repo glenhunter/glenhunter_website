@@ -1,25 +1,7 @@
 baseURL = 'https://www.glenhunter.ca/'
 languageCode = 'en-ca'
 title = 'The Straw House'
-theme = 'pehtheme'
-
-[params]
-  description = 'Building an off-grid, passive solar, straw bale house in Ontario'
-  author = 'Glen Hunter'
-
-[menu]
-  [[menu.main]]
-    name = 'House'
-    url = '/house/'
-    weight = 1
-  [[menu.main]]
-    name = 'Galleries'
-    url = '/galleries/'
-    weight = 2
-  [[menu.main]]
-    name = 'Archive'
-    url = '/posts/'
-    weight = 3
+theme = 'hugo-theme-stack'
 
 # Friendly URL slugs for posts
 [permalinks]
@@ -37,6 +19,7 @@ theme = 'pehtheme'
 [outputs]
   home = ['HTML', 'RSS']
   section = ['HTML', 'RSS']
+  page = ['HTML']
 
 [outputFormats.RSS]
   mediaType = 'application/rss+xml'
@@ -49,3 +32,15 @@ theme = 'pehtheme'
       unsafe = true
   [markup.highlight]
     noClasses = false
+
+# Related content
+[related]
+  includeNewer = true
+  threshold = 60
+  toLower = false
+  [[related.indices]]
+    name = 'tags'
+    weight = 100
+  [[related.indices]]
+    name = 'categories'
+    weight = 200

@@ -5,6 +5,7 @@ draft: false
 tags: ["House", "Interior"]
 aliases:
   - "/2009/09/ceiling-progress.html"
+image: "/galleries/20090928/ceiling1.jpg"
 ---
 
 We've been making some excellent progress on the ceiling. It's rough work handling the hardwood boards up over your head, I can only manage about 4 hours at a time before I'm done. For the back section we'll mill the boards thinner, we don't need a full 5/8" for a ceiling, 1/2" would work out just fine.

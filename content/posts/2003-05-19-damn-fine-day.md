@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/damn-fine-day.html"
+image: "/galleries/20030518/0.jpg"
 ---
 
 Here's the rundown: 2 working phone lines, 2 house guests, 2 bays caulked, the bathroom and kitchen painted, and some drywalling done.

@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/01/working-towards-another-milest.html"
+image: "/galleries/20030120/0.jpg"
 ---
 
 If things go right, if we can maintain our kharmic alignment (or something like that) we will have heat on Wednesday. Given that they're calling for a low of -25C on Wednesday that would be a good thing(TM). The gas fitters are supposed to be in tomorrow, hooking up the tank (1000 gallons) and running the gas lines to the boiler and kitchen stove. The guys from Generation Solar might have been there today, and will be there tomorrow finishing up the electrical install. So we'll have electricity and gas, all we'll need are the various manifolds etc for the radiant heat system. Dan Peel has assured me that he will be there on Wednesday to hook it all up and sometime that afternoon we will flick the switch and have heat. If you hear a faint "Yippee" from the north, that will be me, in case you haven't been following along it has been DAMN cold for the last little while.

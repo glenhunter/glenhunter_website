@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/winter-wonderland.html"
+image: "/galleries/20021102/0.jpg"
 ---
 
 What a wild day we had today. We arrived at 9am to fairly heavy flurries. Our game plan was to get the corners filled in and as many of the trusses up as possible. We hand bombed the final four trusses and I went up and nailed them in place. Meanwhile Dad and Mike worked on the corners. Because the roof tapers at the edges the corners have to made up special.

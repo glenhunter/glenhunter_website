@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2008/07/july-update.html"
+image: "/galleries/20080707/bench1.jpg"
 ---
 
 Spring and summer have been busy around the house. The bench is complete except for finishing. I haven't decided yet what kind of finish I want to use on the bench yet, though I'm leaning towards [Tried and True Linseed Oil and Beeswax](http://www.leevalley.com/wood/page.aspx?c=1&p=45105&cat=1,190,42942) finish as I love the depth and glow it gives to wood. Danish oil seems to be the traditional choice.

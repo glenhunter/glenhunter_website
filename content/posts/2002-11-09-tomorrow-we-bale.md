@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/tomorrow-we-bale.html"
+image: "/galleries/20021108/0.jpg"
 ---
 
 Another long day today. In attendence today we had: Mom and Dad, Pete (the strawbale fella), Dana (a coworker), Leslie, Andrew, Andy, (three more straw baler's), Rene, Joanne and myself.

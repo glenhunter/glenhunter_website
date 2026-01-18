@@ -5,6 +5,7 @@ draft: false
 tags: ["Sustainable Homes"]
 aliases:
   - "/2004/08/coboconk-house.html"
+image: "/galleries/20040820/0.jpg"
 ---
 
 I spent a good portion of the week helping build a straw bale cottage up on Balsam Lake. The property is owned by a lovely lady named Gerarda Schouten, a retired schoolteacher who has decided to make the lake her home.

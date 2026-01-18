@@ -5,6 +5,7 @@ draft: false
 tags: ["Renewable Energy"]
 aliases:
   - "/2008/05/wind-generator-update.html"
+image: "/galleries/20080511/jp_brokenblade.jpg"
 ---
 
 We dropped the tower a couple of weeks ago to see if it was alright before we ordered new blades.

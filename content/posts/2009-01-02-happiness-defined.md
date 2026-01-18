@@ -5,6 +5,7 @@ draft: false
 tags: ["Declan", "Gil"]
 aliases:
   - "/2009/01/happiness-defined.html"
+image: "/galleries/20090101/sledding1.jpg"
 ---
 
 

@@ -5,6 +5,7 @@ draft: false
 tags: ["Exterior"]
 aliases:
   - "/2002/11/ready-for-the-crane.html"
+image: "/galleries/20021129/0.jpg"
 ---
 
 I'd like to say that I came up today and got a huge amount of work done... but really my dad and Rene had just about everything done. I hammered a few nails, stuffed some insulation into the ceiling, but really I was just impressed with what Dad had got done.

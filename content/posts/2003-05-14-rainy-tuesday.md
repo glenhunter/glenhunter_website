@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/rainy-tuesday.html"
+image: "/galleries/20030513/0.jpg"
 ---
 
 Mom finished the taping and priming. Dad worked on the conduit and wiring. I did a whole bunch of different stuff. Tomorrow Pete and Tina are back and we'll get that last wall done. Bell comes tomorrow, we should have a working phone.

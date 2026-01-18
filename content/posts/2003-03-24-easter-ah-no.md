@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/03/easter-ah-no.html"
+image: "/galleries/20030323/0.jpg"
 ---
 
 We had an interesting weekend.

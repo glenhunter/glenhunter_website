@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/01/fixing-a-leak.html"
+image: "/galleries/20030125/0.jpg"
 ---
 
 How do you fix a leak in a radiant floor pipe under a 4" concrete slab? We [documented the whole process](http://www.glenhunter.ca/gallery/20030125/index.html) for your edification and education.

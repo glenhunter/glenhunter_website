@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/11/i-have-a-hammer.html"
+image: "/galleries/20021101/0.jpg"
 ---
 
 Headed up to the land today to work on the trusses, unfortunately they weren't back yet. It was just as well though since I showed up right in the middle of a snow squall, and you really don't want to be working on the roof in driving snow.

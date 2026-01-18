@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/another-stunning-day.html"
+image: "/galleries/20030519/0.jpg"
 ---
 
 20C, sunny, couldn't ask for better. Dad worked on the window casements. We're doing them in maple harvested from our land. Each has to be custom made since each window frame is slightly different. I spent most of the day up in the gallery caulking seams and cutting off window spacers.

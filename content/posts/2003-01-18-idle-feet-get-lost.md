@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/01/idle-feet-get-lost.html"
+image: "/galleries/20030118/0.jpg"
 ---
 
 We didn't work today. It was -21C this morning and since we Hunter's value our various extremities we didn't go down to the house today. Instead Dad and I drove into Peterborough and picked up his new 8" industrial jointer. And no, that has nothing to do with Canada relaxing its dope laws. The beast weighs 600 pounds; we managed to get the box into his garage, it may stay there for a while, neither Dad nor I could lift the main table.

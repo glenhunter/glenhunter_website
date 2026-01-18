@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/04/april-in-ontario.html"
+image: "/galleries/20030404/0.jpg"
 ---
 
 Not a lot of work got done today, lotsa driving around in fairly crappy weather. Over the course of twleve hours about 8-12 inches of snow fell around southern Ontario. Our driveway has 12" of snow on it, and it hasn't been plowed. I managed to get in with the truck, but it wasn't fun. So the roofing guys weren't there, the plumber couldn't get in, and Joanne is stuck in Toronto, since all Go trains were cancelled this afternoon. The weather people are calling for more of the same tonight.

@@ -5,6 +5,7 @@ draft: false
 tags: ["Exterior", "House"]
 aliases:
   - "/2008/07/the-new-deck.html"
+image: "/galleries/20080726/deck0.jpg"
 ---
 
 Long time readers might recall [a post I wrote back in April of 2005](http://www.glenhunter.ca/2005/04/whats-happening-this-summer-ou.html) talking about milling cedar and the fabulous decks that would be built. I'm pleased to report that construction has finally begun on the east decks, including a new deck directly off the front door.

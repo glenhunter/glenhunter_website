@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/05/8-days-and-counting.html"
+image: "/galleries/20030517/0.jpg"
 ---
 
 We have a dial-tone!! Just one line works, but it's a start. In the end the problem had to be handed up to a higher order of technician - the so-called "Cable Guy". He was utterly unlike Jim Carrey, but, as has become a tradition in this project, he knew our land. In fact he had hunted coyotes on our land and killed his first one in the south field. I did the nod and smile thing.

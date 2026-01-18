@@ -5,6 +5,7 @@ draft: false
 tags: ["Renewable Energy"]
 aliases:
   - "/2004/01/positioning-solar-panels-in-no.html"
+image: "/galleries/20021208/0.jpg"
 ---
 
 This isn't a post about solar panel azimuth or anything so technical. It's far more practical advice I'm offering today: if you live in an area that gets a great deal of snow (currently we have between 2 and 3 feet), and you are going to be putting your panels up on your roof, make sure that you have a easy, safe method of clearing snow off of them. Yes the snow will eventually melt off, but I hate losing a full day of sun waiting. Clearing the snow off our panels is a chore that I do not enjoy, climbing the ladder onto the very slippery steel roof and clearing the panels is bad enough, but getting back off the roof and onto the ladder is NOT FUN. The only consolation is that if I fall it will be into four foot deep drifts and onto [Gator, who will be trying to catch the falling snow](http://www.glenhunter.ca/gallery/20021208/Pages/Image0.html), and will instead get me.

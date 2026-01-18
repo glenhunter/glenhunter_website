@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2003/03/more-of-the-same.html"
+image: "/galleries/20030330/0.jpg"
 ---
 
 Pretty much the same deal as last weekend.

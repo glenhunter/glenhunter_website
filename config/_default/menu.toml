@@ -1,0 +1,40 @@
+# Main menu (appears in sidebar)
+[[main]]
+  identifier = 'home'
+  name = 'Home'
+  url = '/'
+  weight = 1
+  [main.params]
+    icon = 'home'
+
+[[main]]
+  identifier = 'house'
+  name = 'House'
+  url = '/house/'
+  weight = 2
+  [main.params]
+    icon = 'link'
+
+[[main]]
+  identifier = 'galleries'
+  name = 'Galleries'
+  url = '/galleries/'
+  weight = 3
+  [main.params]
+    icon = 'link'
+
+[[main]]
+  identifier = 'archive'
+  name = 'Archive'
+  url = '/posts/'
+  weight = 4
+  [main.params]
+    icon = 'archives'
+
+# Social links (appears at bottom of sidebar)
+[[social]]
+  identifier = 'github'
+  name = 'GitHub'
+  url = 'https://github.com/glenhunter'
+  [social.params]
+    icon = 'brand-github'

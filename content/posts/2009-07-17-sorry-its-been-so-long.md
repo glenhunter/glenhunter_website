@@ -5,6 +5,7 @@ draft: false
 tags: ["Exterior"]
 aliases:
   - "/2009/07/sorry-its-been-so-long.html"
+image: "/galleries/20090716/cash.jpg"
 ---
 
 As often happens around here it's been quite a while since my last post, so I figured I'd upload some pictures to give a sense of some recent events around here.

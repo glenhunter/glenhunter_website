@@ -5,6 +5,7 @@ draft: false
 tags: ["Heating"]
 aliases:
   - "/2003/04/rube-goldberg-came-to-our-hous.html"
+image: "/galleries/20030426/0.jpg"
 ---
 
 Well you should see our mechanical room now. We have great soaring pieces of pipe, a panopoly of pumps and pressure tanks all humming and burbling in their own ways. Evidently Simon ran into some trouble on Friday as the solar hot water system is still in pieces. Nothing involving fluids seems to go well at our place.

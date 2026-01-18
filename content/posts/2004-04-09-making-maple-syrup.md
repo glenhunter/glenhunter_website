@@ -4,6 +4,7 @@ date: 2004-04-09T00:37:51
 draft: false
 aliases:
   - "/2004/04/making-maple-syrup.html"
+image: "/galleries/20040408/0.jpg"
 ---
 
 Many of our neighbours tap trees and make maple syrup. In our little area there are several good sized operations and one of our neighbours has even won a few 'World Champion' ribbons for his syrup (I add the quotes because maple syrup is only made in Ontario, Quebec and a few north-eastern states).

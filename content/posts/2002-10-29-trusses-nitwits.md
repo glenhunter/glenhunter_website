@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/10/trusses-nitwits.html"
+image: "/galleries/20021029/0.jpg"
 ---
 
 With the back part of the post and beam structure done the guys could start on the trusses. [Dad sent some pictures of what they got done today](http://www.glenhunter.ca/gallery/20021029/index.html).

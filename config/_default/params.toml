@@ -1,0 +1,55 @@
+# Stack theme parameters
+mainSections = ['posts']
+featuredImageField = 'image'
+rssFullContent = true
+
+[footer]
+  since = 2002
+
+[dateFormat]
+  published = 'Jan 2, 2006'
+  lastUpdated = 'Jan 2, 2006 15:04 MST'
+
+[sidebar]
+  emoji = ''
+  subtitle = 'Building an off-grid, passive solar, straw bale house in Ontario'
+
+  [sidebar.avatar]
+    enabled = false
+
+[article]
+  math = false
+  toc = false
+  readingTime = true
+
+  [article.license]
+    enabled = false
+
+[comments]
+  enabled = false
+
+[[widgets.homepage]]
+  type = 'search'
+
+[[widgets.homepage]]
+  type = 'archives'
+  [widgets.homepage.params]
+    limit = 5
+
+[[widgets.homepage]]
+  type = 'tag-cloud'
+  [widgets.homepage.params]
+    limit = 20
+
+[[widgets.page]]
+  type = 'toc'
+
+[colorScheme]
+  toggle = true
+  default = 'auto'
+
+[imageProcessing]
+  [imageProcessing.cover]
+    enabled = true
+  [imageProcessing.content]
+    enabled = true

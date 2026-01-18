@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/09/filling-in-the-forms.html"
+image: "/galleries/20020914/0.jpg"
 ---
 
 We started filling in the forms today, leveling the ground up to prepare for the slab going in, hopefully next week. Before that happens we have to put in the rough plumbing, insulation and the piping for the radiant in-floor heating.

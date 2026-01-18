@@ -5,6 +5,7 @@ draft: false
 tags: ["House"]
 aliases:
   - "/2002/10/window-and-door-bucks.html"
+image: "/galleries/20021020/0.jpg"
 ---
 
 We did some work on the door and window bucks today but got rained out. I also replaced the inside portion of the straw bale curbs - I had made a mistake and didn't leave enough space for the weight of the outer layer of stucco. The curbs are now 16" wide, that should do the trick. Next week they continue with the post and beam, I'm hoping to get up the for at least one day. I hate just getting the daily report from my Dad, I want to get up there and participate a bit more, the weekend just isn't enough.
