@@ -1,0 +1,33 @@
+{{- $galleryId := .Get 0 -}}
+{{- $gallery := .Site.GetPage (printf "/galleries/%s" $galleryId) -}}
+
+{{- if $gallery -}}
+  {{- $images := $gallery.Resources.ByType "image" -}}
+  {{- if $images -}}
+  <figure class="my-8 p-4 bg-zinc-50 rounded-xl" role="group" aria-label="Photo gallery from {{ $gallery.Title }}">
+    <figcaption class="text-sm text-zinc-600 mb-4 pb-3 border-b border-zinc-200">
+      <a href="{{ $gallery.RelPermalink }}" class="font-medium text-blue-600 hover:underline">{{ $gallery.Title }}</a>
+      <span class="mx-1">—</span>
+      <span>{{ len $images }} photos</span>
+    </figcaption>
+    <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-2">
+      {{- range $images -}}
+        {{- $thumb := .Fill "200x200" -}}
+        <a href="{{ .RelPermalink }}" target="_blank" rel="noopener" class="block aspect-square overflow-hidden rounded hover:opacity-80 transition-opacity">
+          <img
+            src="{{ $thumb.RelPermalink }}"
+            alt="{{ with .Title }}{{ . }}{{ else }}Photo{{ end }}"
+            width="{{ $thumb.Width }}"
+            height="{{ $thumb.Height }}"
+            loading="lazy"
+            class="w-full h-full object-cover">
+        </a>
+      {{- end -}}
+    </div>
+  </figure>
+  {{- else -}}
+  <p class="my-4"><a href="{{ $gallery.RelPermalink }}" class="text-blue-600 hover:underline">View gallery: {{ $gallery.Title }}</a></p>
+  {{- end -}}
+{{- else -}}
+<p class="my-4 text-zinc-500 italic">Gallery {{ $galleryId }} not found</p>
+{{- end -}}

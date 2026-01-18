@@ -1,0 +1,53 @@
+{{ define "main" }}
+<div class="py-8 md:py-14">
+  <header class="mb-10">
+    <h1 class="text-3xl md:text-4xl font-bold mb-2">{{ .Title | default "Archive" }}</h1>
+    <p class="text-zinc-500">All posts from 2002 to present</p>
+  </header>
+
+  <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+    {{/* Main content */}}
+    <div class="lg:col-span-3">
+      {{- $posts := .Pages.ByDate.Reverse }}
+      {{- range $posts.GroupByDate "2006" }}
+      <section class="mb-10">
+        <h2 id="year-{{ .Key }}" class="text-sm font-semibold uppercase tracking-wider text-zinc-400 mb-4 pb-2 border-b">{{ .Key }}</h2>
+        <ul class="space-y-2">
+          {{- range .Pages }}
+          <li class="flex items-baseline">
+            <a href="{{ .RelPermalink }}" class="hover:text-blue-600">{{ .Title }}</a>
+            <span class="flex-1 border-b border-dotted border-zinc-300 mx-3"></span>
+            <time class="text-sm text-zinc-400 whitespace-nowrap" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
+          </li>
+          {{- end }}
+        </ul>
+      </section>
+      {{- end }}
+    </div>
+
+    {{/* Sidebar */}}
+    <aside class="lg:col-span-1">
+      <div class="sticky top-24">
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-3">Browse by Year</h3>
+        <ul class="space-y-1 mb-8">
+          {{- range $posts.GroupByDate "2006" }}
+          <li>
+            <a href="#year-{{ .Key }}" class="flex justify-between py-1 text-sm text-zinc-600 hover:text-black">
+              <span>{{ .Key }}</span>
+              <span class="text-zinc-400">{{ len .Pages }}</span>
+            </a>
+          </li>
+          {{- end }}
+        </ul>
+
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-3">Tags</h3>
+        <div class="flex flex-wrap gap-2">
+          {{- range $.Site.Taxonomies.tags }}
+          <a href="{{ .Page.RelPermalink }}" class="text-sm px-3 py-1 bg-zinc-100 hover:bg-zinc-200 rounded-full">{{ .Page.Title }}</a>
+          {{- end }}
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+{{ end }}

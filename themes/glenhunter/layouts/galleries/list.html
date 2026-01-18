@@ -1,0 +1,47 @@
+{{ define "main" }}
+<div class="container">
+  <section class="section">
+    <header class="section-header">
+      <h1>{{ .Title | default "Photo Galleries" }}</h1>
+      {{- with .Description }}
+      <p>{{ . }}</p>
+      {{- end }}
+    </header>
+
+    {{- $galleries := .Pages.ByDate.Reverse }}
+    {{- range $galleries.GroupByDate "2006" }}
+    <section class="archive-year" aria-labelledby="gallery-year-{{ .Key }}">
+      <h2 id="gallery-year-{{ .Key }}">{{ .Key }}</h2>
+      <ul class="gallery-list" role="list">
+        {{- range .Pages }}
+        <li>
+          <article>
+            {{- $images := .Resources.ByType "image" }}
+            {{- $thumb := index $images 0 }}
+            {{- if $thumb }}
+            {{- $thumbResized := $thumb.Fill "600x375" }}
+            <a href="{{ .RelPermalink }}" class="gallery-thumb">
+              <img
+                src="{{ $thumbResized.RelPermalink }}"
+                alt=""
+                width="{{ $thumbResized.Width }}"
+                height="{{ $thumbResized.Height }}"
+                loading="lazy">
+            </a>
+            {{- end }}
+            <div class="gallery-info">
+              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+              {{- if $images }}
+              <p class="photo-count">{{ len $images }} photos</p>
+              {{- end }}
+            </div>
+          </article>
+        </li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+  </section>
+</div>
+{{ end }}

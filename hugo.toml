@@ -1,0 +1,51 @@
+baseURL = 'https://www.glenhunter.ca/'
+languageCode = 'en-ca'
+title = 'The Straw House'
+theme = 'pehtheme'
+
+[params]
+  description = 'Building an off-grid, passive solar, straw bale house in Ontario'
+  author = 'Glen Hunter'
+
+[menu]
+  [[menu.main]]
+    name = 'House'
+    url = '/house/'
+    weight = 1
+  [[menu.main]]
+    name = 'Galleries'
+    url = '/galleries/'
+    weight = 2
+  [[menu.main]]
+    name = 'Archive'
+    url = '/posts/'
+    weight = 3
+
+# Friendly URL slugs for posts
+[permalinks]
+  [permalinks.page]
+    posts = '/posts/:slug/'
+  [permalinks.section]
+    posts = '/posts/'
+
+# Image processing
+[imaging]
+  quality = 85
+  resampleFilter = 'Lanczos'
+
+# RSS/Atom feeds
+[outputs]
+  home = ['HTML', 'RSS']
+  section = ['HTML', 'RSS']
+
+[outputFormats.RSS]
+  mediaType = 'application/rss+xml'
+  baseName = 'feed'
+
+# Markup settings
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false

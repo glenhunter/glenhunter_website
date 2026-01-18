@@ -1,0 +1,19 @@
+<header role="banner">
+  <div class="header-inner">
+    <a href="{{ .Site.BaseURL }}" class="site-title" rel="home">
+      {{ .Site.Title }}
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul role="list">
+        {{- range .Site.Menus.main }}
+        <li>
+          <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>
+            {{ .Name }}
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+    </nav>
+  </div>
+</header>

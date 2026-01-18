@@ -1,0 +1,47 @@
+{{ define "main" }}
+<div class="py-8 md:py-14">
+  <header class="mb-10">
+    <h1 class="text-3xl md:text-4xl font-bold mb-2">{{ .Title | default "Photo Galleries" }}</h1>
+    {{- with .Description }}
+    <p class="text-zinc-500">{{ . }}</p>
+    {{- end }}
+  </header>
+
+  {{- $galleries := .Pages.ByDate.Reverse }}
+  {{- range $galleries.GroupByDate "2006" }}
+  <section class="mb-12">
+    <h2 class="text-sm font-semibold uppercase tracking-wider text-zinc-400 mb-6 pb-2 border-b">{{ .Key }}</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {{- range .Pages }}
+      <article class="group">
+        {{- $images := .Resources.ByType "image" }}
+        {{- $thumb := index $images 0 }}
+        {{- if $thumb }}
+        {{- $thumbResized := $thumb.Fill "600x400" }}
+        <a href="{{ .RelPermalink }}" class="block aspect-[3/2] overflow-hidden rounded-lg mb-3">
+          <img
+            src="{{ $thumbResized.RelPermalink }}"
+            alt=""
+            width="{{ $thumbResized.Width }}"
+            height="{{ $thumbResized.Height }}"
+            loading="lazy"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+        </a>
+        {{- end }}
+        <h3 class="font-medium">
+          <a href="{{ .RelPermalink }}" class="hover:text-blue-600">{{ .Title }}</a>
+        </h3>
+        <div class="text-sm text-zinc-500">
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
+          {{- if $images }}
+          <span class="mx-1">•</span>
+          <span>{{ len $images }} photos</span>
+          {{- end }}
+        </div>
+      </article>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</div>
+{{ end }}

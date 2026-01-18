@@ -1,0 +1,33 @@
+{{ define "main" }}
+<header class="section-header">
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}
+  <p>{{ . }}</p>
+  {{- end }}
+</header>
+
+{{- if .Content }}
+<div class="content">
+  {{ .Content }}
+</div>
+{{- end }}
+
+{{- $pages := .Pages }}
+{{- if $pages }}
+<ul class="page-list" role="list">
+  {{- range $pages }}
+  <li>
+    <article>
+      <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+      {{- with .Date }}
+      <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "January 2, 2006" }}</time>
+      {{- end }}
+      {{- with .Summary }}
+      <p>{{ . }}</p>
+      {{- end }}
+    </article>
+  </li>
+  {{- end }}
+</ul>
+{{- end }}
+{{ end }}

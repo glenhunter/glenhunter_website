@@ -1,0 +1,32 @@
+{{ define "main" }}
+<article class="max-w-3xl mx-auto py-8 md:py-14">
+  <header class="mb-8">
+    <h1 class="text-3xl md:text-4xl font-bold mb-4">{{ .Title }}</h1>
+    {{- with .Description }}
+    <p class="text-xl text-zinc-600">{{ . }}</p>
+    {{- end }}
+  </header>
+
+  <div class="prose lg:prose-lg max-w-none">
+    {{ .Content }}
+  </div>
+
+  {{/* Sub-pages if this is a section */}}
+  {{- $children := .Pages }}
+  {{- if $children }}
+  <nav class="mt-12 pt-8 border-t">
+    <h2 class="text-xl font-bold mb-4">In this section</h2>
+    <ul class="space-y-2">
+      {{- range $children }}
+      <li>
+        <a href="{{ .RelPermalink }}" class="text-blue-600 hover:underline">{{ .Title }}</a>
+        {{- with .Description }}
+        <span class="text-zinc-500"> — {{ . }}</span>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ul>
+  </nav>
+  {{- end }}
+</article>
+{{ end }}

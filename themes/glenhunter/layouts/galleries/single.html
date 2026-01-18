@@ -1,0 +1,46 @@
+{{ define "main" }}
+<article class="gallery">
+  <div class="container">
+    <header>
+      <h1>{{ .Title }}</h1>
+      {{- with .Date }}
+      <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "January 2, 2006" }}</time>
+      {{- end }}
+    </header>
+
+    {{- with .Content }}
+    <div class="content">
+      {{ . }}
+    </div>
+    {{- end }}
+
+    {{- $images := .Resources.ByType "image" }}
+    {{- if $images }}
+    <div class="gallery-grid" role="list" aria-label="Photo gallery">
+      {{- range $images }}
+      {{- $thumb := .Fill "300x300" }}
+      <figure role="listitem">
+        <a href="{{ .RelPermalink }}" target="_blank" rel="noopener">
+          <img
+            src="{{ $thumb.RelPermalink }}"
+            alt="{{ with .Title }}{{ . }}{{ else }}Photo from gallery{{ end }}"
+            width="{{ $thumb.Width }}"
+            height="{{ $thumb.Height }}"
+            loading="lazy">
+        </a>
+      </figure>
+      {{- end }}
+    </div>
+    {{- end }}
+
+    <nav class="gallery-nav" aria-label="Gallery navigation">
+      {{- with .PrevInSection }}
+      <a href="{{ .RelPermalink }}" rel="prev">&larr; {{ .Title }}</a>
+      {{- end }}
+      {{- with .NextInSection }}
+      <a href="{{ .RelPermalink }}" rel="next">{{ .Title }} &rarr;</a>
+      {{- end }}
+    </nav>
+  </div>
+</article>
+{{ end }}

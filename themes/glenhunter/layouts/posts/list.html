@@ -1,0 +1,53 @@
+{{ define "main" }}
+<div class="container">
+  <section class="section">
+    <header class="section-header">
+      <h1>{{ .Title | default "Blog" }}</h1>
+    </header>
+
+    <div class="archive-layout">
+      {{/* Main content - all posts grouped by year */}}
+      <div class="archive-main">
+        {{- $posts := .Pages.ByDate.Reverse }}
+        {{- range $posts.GroupByDate "2006" }}
+        <section class="archive-year" aria-labelledby="year-{{ .Key }}">
+          <h2 id="year-{{ .Key }}">{{ .Key }}</h2>
+          <ul class="post-list" role="list">
+            {{- range .Pages }}
+            <li>
+              <article>
+                <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2" }}</time>
+              </article>
+            </li>
+            {{- end }}
+          </ul>
+        </section>
+        {{- end }}
+      </div>
+
+      {{/* Sidebar */}}
+      <aside class="archive-sidebar" aria-label="Archive navigation">
+        <h3>Browse by Month</h3>
+        <ul class="archive-months" role="list">
+          {{- range $posts.GroupByDate "January 2006" }}
+          <li>
+            <a href="#year-{{ (index .Pages 0).Date.Format "2006" }}">
+              {{ .Key }}
+              <span class="count">{{ len .Pages }}</span>
+            </a>
+          </li>
+          {{- end }}
+        </ul>
+
+        <h3>Tags</h3>
+        <nav class="tag-cloud" aria-label="Tags">
+          {{- range $.Site.Taxonomies.tags }}
+          <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>
+          {{- end }}
+        </nav>
+      </aside>
+    </div>
+  </section>
+</div>
+{{ end }}

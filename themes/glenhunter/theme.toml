@@ -1,0 +1,13 @@
+name = 'Glen Hunter Theme'
+license = 'MIT'
+licenselink = 'https://github.com/glenhunter/glenhunter_website/blob/main/LICENSE'
+description = 'Minimal, accessible theme for glenhunter.ca'
+homepage = 'https://www.glenhunter.ca/'
+
+[author]
+  name = 'Glen Hunter'
+
+[params]
+  [params.features]
+    accessibility = true
+    semanticHTML = true

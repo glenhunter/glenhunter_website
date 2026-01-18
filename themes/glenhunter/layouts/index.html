@@ -1,0 +1,122 @@
+{{ define "main" }}
+{{/* Hero with text overlay */}}
+<section class="hero hero--full" aria-labelledby="hero-heading">
+  <div class="hero-image">
+    <img src="{{ "images/hunter-house-23__large.jpg" | relURL }}" alt="Off-grid straw bale house" loading="eager">
+  </div>
+  <div class="hero-overlay">
+    <div class="container">
+      <h1 id="hero-heading" class="visually-hidden">{{ .Site.Title }}</h1>
+      <div class="hero-text">
+        {{ with .Content }}{{ . }}{{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  {{/* Three main topics */}}
+  <section class="section" aria-labelledby="topics-heading">
+    <h2 id="topics-heading" class="visually-hidden">Learn About</h2>
+    <div class="topic-grid">
+      <article class="topic-card">
+        <a href="{{ "house/straw-bale/" | relURL }}" class="topic-card-link">
+          <div class="topic-card-image">
+            <img src="{{ "images/hunter-house-28__large.jpg" | relURL }}" alt="Straw bale wall construction" loading="lazy">
+          </div>
+          <div class="topic-card-content">
+            <h3>Straw Bale</h3>
+            <p>An inexpensive, renewable building method that's been around for over 100 years.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="topic-card">
+        <a href="{{ "house/off-grid/" | relURL }}" class="topic-card-link">
+          <div class="topic-card-image">
+            <img src="{{ "images/hunter_house_(dark)__large.jpg" | relURL }}" alt="Solar panels in snow" loading="lazy">
+          </div>
+          <div class="topic-card-content">
+            <h3>Off Grid</h3>
+            <p>Not connected to the electrical grid, water, sewer, or gas mains.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="topic-card">
+        <a href="{{ "house/passive-solar/" | relURL }}" class="topic-card-link">
+          <div class="topic-card-image">
+            <img src="{{ "images/hero-aerial.jpg" | relURL }}" alt="Sun shining through windows" loading="lazy">
+          </div>
+          <div class="topic-card-content">
+            <h3>Passive Solar</h3>
+            <p>Positioning the house so the sun heats it in winter but not in summer.</p>
+          </div>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  {{/* Quick links */}}
+  <section class="section section--alt" aria-labelledby="explore-heading">
+    <div class="section-header">
+      <h2 id="explore-heading">Explore</h2>
+    </div>
+    <nav class="explore-links" aria-label="Site sections">
+      <a href="{{ "house/" | relURL }}" class="explore-link">
+        <span class="explore-link-title">The House</span>
+        <span class="explore-link-desc">Overview of the project</span>
+      </a>
+      <a href="{{ "house/land/" | relURL }}" class="explore-link">
+        <span class="explore-link-title">The Land</span>
+        <span class="explore-link-desc">100 acres of forest and farmland</span>
+      </a>
+      <a href="{{ "galleries/" | relURL }}" class="explore-link">
+        <span class="explore-link-title">Photo Galleries</span>
+        <span class="explore-link-desc">Construction photos from 2002–2009</span>
+      </a>
+      <a href="{{ "posts/" | relURL }}" class="explore-link">
+        <span class="explore-link-title">Archive</span>
+        <span class="explore-link-desc">All posts from the beginning</span>
+      </a>
+    </nav>
+  </section>
+
+  {{/* Recent Galleries - condensed */}}
+  {{- $galleries := (where .Site.RegularPages "Section" "galleries").ByDate.Reverse }}
+  {{- if $galleries }}
+  <section class="section" aria-labelledby="galleries-heading">
+    <div class="section-header">
+      <h2 id="galleries-heading">Recent Photos</h2>
+    </div>
+    <ul class="gallery-list gallery-list--compact" role="list">
+      {{- range first 4 $galleries }}
+      <li>
+        <article>
+          {{- $images := .Resources.ByType "image" }}
+          {{- $thumb := index $images 0 }}
+          {{- if $thumb }}
+          {{- $thumbResized := $thumb.Fill "400x300" }}
+          <a href="{{ .RelPermalink }}" class="gallery-thumb">
+            <img
+              src="{{ $thumbResized.RelPermalink }}"
+              alt=""
+              width="{{ $thumbResized.Width }}"
+              height="{{ $thumbResized.Height }}"
+              loading="lazy">
+          </a>
+          {{- end }}
+          <div class="gallery-info">
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          </div>
+        </article>
+      </li>
+      {{- end }}
+    </ul>
+    <p class="mt-md text-center">
+      <a href="{{ "galleries/" | relURL }}" class="btn btn--outline">View All Galleries</a>
+    </p>
+  </section>
+  {{- end }}
+</div>
+{{ end }}

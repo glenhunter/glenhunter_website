@@ -1,0 +1,35 @@
+{{ define "main" }}
+<article class="post">
+  <div class="container">
+    <header>
+      <h1>{{ .Title }}</h1>
+      {{- with .Date }}
+      <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "January 2, 2006" }}</time>
+      {{- end }}
+      {{- with .Params.tags }}
+      <ul class="tags" aria-label="Tags">
+        {{- range . }}
+        {{- $tag := $.Site.GetPage (printf "/tags/%s" .) }}
+        {{- if $tag }}
+        <li><a href="{{ $tag.RelPermalink }}">{{ . }}</a></li>
+        {{- end }}
+        {{- end }}
+      </ul>
+      {{- end }}
+    </header>
+
+    <div class="content">
+      {{ .Content }}
+    </div>
+
+    <nav class="post-nav" aria-label="Post navigation">
+      {{- with .PrevInSection }}
+      <a href="{{ .RelPermalink }}" rel="prev">&larr; {{ .Title }}</a>
+      {{- end }}
+      {{- with .NextInSection }}
+      <a href="{{ .RelPermalink }}" rel="next">{{ .Title }} &rarr;</a>
+      {{- end }}
+    </nav>
+  </div>
+</article>
+{{ end }}

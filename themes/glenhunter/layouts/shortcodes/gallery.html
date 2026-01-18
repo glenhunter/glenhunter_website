@@ -1,0 +1,30 @@
+{{- $galleryId := .Get 0 -}}
+{{- $gallery := .Site.GetPage (printf "/galleries/%s" $galleryId) -}}
+
+{{- if $gallery -}}
+  {{- $images := $gallery.Resources.ByType "image" -}}
+  {{- if $images -}}
+  <figure class="post-gallery" role="group" aria-label="Photo gallery from {{ $gallery.Title }}">
+    <figcaption>
+      <a href="{{ $gallery.RelPermalink }}">{{ $gallery.Title }}</a> — {{ len $images }} photos
+    </figcaption>
+    <div class="gallery-grid">
+      {{- range $images -}}
+        {{- $thumb := .Fill "250x250" -}}
+        <a href="{{ .RelPermalink }}" target="_blank" rel="noopener">
+          <img
+            src="{{ $thumb.RelPermalink }}"
+            alt="{{ with .Title }}{{ . }}{{ else }}Photo{{ end }}"
+            width="{{ $thumb.Width }}"
+            height="{{ $thumb.Height }}"
+            loading="lazy">
+        </a>
+      {{- end -}}
+    </div>
+  </figure>
+  {{- else -}}
+  <p><a href="{{ $gallery.RelPermalink }}">View gallery: {{ $gallery.Title }}</a></p>
+  {{- end -}}
+{{- else -}}
+<p><em>Gallery {{ $galleryId }} not found</em></p>
+{{- end -}}
