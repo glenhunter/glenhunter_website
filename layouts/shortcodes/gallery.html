@@ -4,40 +4,11 @@
 {{- if $gallery -}}
   {{- $images := $gallery.Resources.ByType "image" -}}
   {{- if $images -}}
-  <style>
-    .article-content .photo-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(80px, auto));
-      grid-auto-rows: 120px;
-      gap: 6px;
-      margin: 1.5rem 0;
-    }
-    .article-content .photo-grid .photo-thumb {
-      margin: 0;
-      height: 120px;
-      border-radius: 4px;
-      cursor: pointer;
-      overflow: hidden;
-    }
-    .article-content .photo-grid .photo-thumb a {
-      display: block;
-      height: 100%;
-    }
-    .article-content .photo-grid .photo-thumb img {
-      height: 120px;
-      width: auto;
-      display: block;
-      transition: opacity 0.2s;
-    }
-    .article-content .photo-grid .photo-thumb img:hover {
-      opacity: 0.8;
-    }
-  </style>
   <div class="photo-grid">
     {{- range $images -}}
       {{- $thumb := .Resize "x240" -}}
       <figure class="photo-thumb">
-        <a href="{{ .RelPermalink }}" target="_blank">
+        <a href="{{ .RelPermalink }}" target="_blank" rel="noopener">
           <img
             src="{{ $thumb.RelPermalink }}"
             data-full="{{ .RelPermalink }}"
@@ -49,48 +20,11 @@
       </figure>
     {{- end -}}
   </div>
-  <script>
-  (function() {
-    // Custom PhotoSwipe handler for photo-grid galleries
-    var grids = document.querySelectorAll('.photo-grid');
-    grids.forEach(function(grid) {
-      grid.querySelectorAll('.photo-thumb').forEach(function(fig) {
-        var img = fig.querySelector('img');
-        var link = fig.querySelector('a');
-        if (img && link && img.dataset.full) {
-          link.addEventListener('click', function(e) {
-            e.preventDefault();
-            // Find all gallery images in THIS grid
-            var items = [];
-            var startIndex = 0;
-            grid.querySelectorAll('.photo-thumb').forEach(function(f, idx) {
-              var i = f.querySelector('img');
-              if (i && i.dataset.full) {
-                items.push({
-                  src: i.dataset.full,
-                  w: parseInt(i.getAttribute('width')),
-                  h: parseInt(i.getAttribute('height')),
-                  msrc: i.src,
-                  title: i.alt
-                });
-                if (f === fig) startIndex = idx;
-              }
-            });
-            // Open PhotoSwipe
-            var pswpEl = document.querySelector('.pswp');
-            if (pswpEl && window.PhotoSwipe && window.PhotoSwipeUI_Default) {
-              var ps = new PhotoSwipe(pswpEl, PhotoSwipeUI_Default, items, {index: startIndex});
-              ps.init();
-            }
-          });
-        }
-      });
-    });
-  })();
-  </script>
+  {{- $galleryJS := resources.Get "js/gallery.js" | minify -}}
+  <script src="{{ $galleryJS.RelPermalink }}" defer></script>
   {{- else -}}
-  <p class="my-4"><a href="{{ $gallery.RelPermalink }}">View gallery: {{ $gallery.Title }}</a></p>
+  <p><a href="{{ $gallery.RelPermalink }}">View gallery: {{ $gallery.Title }}</a></p>
   {{- end -}}
 {{- else -}}
-<p class="my-4 text-zinc-500 italic">Gallery {{ $galleryId }} not found</p>
+<p class="gallery-not-found">Gallery {{ $galleryId }} not found</p>
 {{- end -}}

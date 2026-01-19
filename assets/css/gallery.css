@@ -1,0 +1,32 @@
+/* Gallery grid styles for photo-grid shortcode */
+.article-content .photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(80px, auto));
+  grid-auto-rows: 120px;
+  gap: 6px;
+  margin: 1.5rem 0;
+}
+
+.article-content .photo-grid .photo-thumb {
+  margin: 0;
+  height: 120px;
+  border-radius: 4px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.article-content .photo-grid .photo-thumb a {
+  display: block;
+  height: 100%;
+}
+
+.article-content .photo-grid .photo-thumb img {
+  height: 120px;
+  width: auto;
+  display: block;
+  transition: opacity 0.2s;
+}
+
+.article-content .photo-grid .photo-thumb img:hover {
+  opacity: 0.8;
+}

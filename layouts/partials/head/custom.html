@@ -1,0 +1,2 @@
+{{- $galleryCSS := resources.Get "css/gallery.css" | minify -}}
+<link rel="stylesheet" href="{{ $galleryCSS.RelPermalink }}">
